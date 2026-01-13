@@ -1,0 +1,14 @@
+/Users/luke/RiderProjects/dice-assignment/bin/Debug/net10.0/dice-assignment
+/Users/luke/RiderProjects/dice-assignment/bin/Debug/net10.0/dice-assignment.deps.json
+/Users/luke/RiderProjects/dice-assignment/bin/Debug/net10.0/dice-assignment.runtimeconfig.json
+/Users/luke/RiderProjects/dice-assignment/bin/Debug/net10.0/dice-assignment.dll
+/Users/luke/RiderProjects/dice-assignment/bin/Debug/net10.0/dice-assignment.pdb
+/Users/luke/RiderProjects/dice-assignment/obj/Debug/net10.0/dice-assignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luke/RiderProjects/dice-assignment/obj/Debug/net10.0/dice-assignment.AssemblyInfoInputs.cache
+/Users/luke/RiderProjects/dice-assignment/obj/Debug/net10.0/dice-assignment.AssemblyInfo.cs
+/Users/luke/RiderProjects/dice-assignment/obj/Debug/net10.0/dice-assignment.csproj.CoreCompileInputs.cache
+/Users/luke/RiderProjects/dice-assignment/obj/Debug/net10.0/dice-assignment.dll
+/Users/luke/RiderProjects/dice-assignment/obj/Debug/net10.0/refint/dice-assignment.dll
+/Users/luke/RiderProjects/dice-assignment/obj/Debug/net10.0/dice-assignment.pdb
+/Users/luke/RiderProjects/dice-assignment/obj/Debug/net10.0/dice-assignment.genruntimeconfig.cache
+/Users/luke/RiderProjects/dice-assignment/obj/Debug/net10.0/ref/dice-assignment.dll
